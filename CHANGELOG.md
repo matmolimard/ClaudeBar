@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+- Grok (SuperGrok) is now a supported provider. It reads the Grok CLI's stored OAuth
+  token from `~/.grok/auth.json` and queries `cli-chat-proxy.grok.com/v1/billing` to
+  show the monthly credit usage (used/limit) and billing-period reset. No browser or
+  cookie is required, and the provider stays silent until the CLI has been authenticated.
+
 ---
 
 ## [0.4.70] - 2026-07-02

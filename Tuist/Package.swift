@@ -6,13 +6,14 @@ import PackageDescription
 import ProjectDescription
 
 let packageSettings = PackageSettings(
-    // Customize the product types for specific package product
-    // Default is .staticFramework
-    // SwiftTerm uses .framework to avoid tuist/tuist#9111 — Tuist 4.78.1+ duplicates
-    // Metal shaders into both Sources and Resources for staticFramework SPM bundles.
     productTypes: [
         "SwiftTerm": .framework,
     ],
+    baseSettings: .settings(
+        base: [
+            "MACOSX_DEPLOYMENT_TARGET": "15.0",
+        ]
+    ),
     targetSettings: [
         "IssueReporting": ["SWIFT_PACKAGE_NAME": "xctest-dynamic-overlay"],
         "IssueReportingPackageSupport": ["SWIFT_PACKAGE_NAME": "xctest-dynamic-overlay"],

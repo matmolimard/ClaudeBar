@@ -504,6 +504,10 @@ enum ProviderVisualIdentityLookup {
             return scheme == .dark
                 ? Color(red: 0.20, green: 0.78, blue: 0.82)
                 : Color(red: 0.12, green: 0.62, blue: 0.66)
+        case "grok":
+            return scheme == .dark
+                ? Color(red: 0.82, green: 0.84, blue: 0.87)
+                : Color(red: 0.16, green: 0.17, blue: 0.20)
         case "mistral":
             return scheme == .dark
                 ? Color(red: 1.0, green: 0.55, blue: 0.0)
@@ -571,6 +575,10 @@ enum ProviderVisualIdentityLookup {
             secondaryColor = scheme == .dark
                 ? Color(red: 0.15, green: 0.55, blue: 0.75)
                 : Color(red: 0.08, green: 0.45, blue: 0.60)
+        case "grok":
+            secondaryColor = scheme == .dark
+                ? Color(red: 0.55, green: 0.57, blue: 0.62)
+                : Color(red: 0.30, green: 0.32, blue: 0.36)
         case "mistral":
             secondaryColor = scheme == .dark
                 ? Color(red: 0.85, green: 0.35, blue: 0.10)
@@ -609,6 +617,7 @@ enum ProviderVisualIdentityLookup {
         case "kiro": return "KiroIcon"
         case "minimax": return "MiniMaxIcon"
         case "cursor": return "CursorIcon"
+        case "grok": return "GrokIcon"
         case "mistral": return "MistralIcon"
         case "opencode-go": return "OpenCodeIcon"
         default: return "QuestionIcon"
@@ -630,6 +639,7 @@ enum ProviderVisualIdentityLookup {
         case "kiro": return "Kiro"
         case "minimax": return "MiniMax"
         case "cursor": return "Cursor"
+        case "grok": return "Grok"
         case "mistral": return "Mistral"
         case "opencode-go": return "OpenCode Go"
         default: return providerId.capitalized
@@ -651,6 +661,7 @@ enum ProviderVisualIdentityLookup {
         case "kiro": return "wand.and.stars.inverse"
         case "minimax": return "waveform"
         case "cursor": return "cursorarrow.rays"
+        case "grok": return "x.square.fill"
         case "mistral": return "cat.fill"
         case "opencode-go": return "square.stack.3d.up.fill"
         default: return "questionmark.circle.fill"

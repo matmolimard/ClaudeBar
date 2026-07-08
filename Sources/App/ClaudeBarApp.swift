@@ -96,6 +96,7 @@ struct ClaudeBarApp: App {
             ),
             KiroProvider(probe: KiroUsageProbe(), settingsRepository: settingsRepository),
             CursorProvider(probe: CursorUsageProbe(), settingsRepository: settingsRepository),
+            GrokProvider(probe: GrokUsageProbe(), settingsRepository: settingsRepository),
             MiniMaxProvider(
                 probe: MiniMaxUsageProbe(settingsRepository: settingsRepository),
                 settingsRepository: settingsRepository
